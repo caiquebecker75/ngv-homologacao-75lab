@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta id="versaoDeck" content="20261202125026">
+<meta id="versaoDeck" content="20261202130312">
 <title>75 LAB · Homologação NGV</title>
 <meta name="description" content="Homologação da 75 LAB como fornecedora do estande NGV na Conexão Farma 2027: cartão CNPJ, QSA, certidões, portfólio, referências, cronograma, proposta e endereço.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/deck.css?v=20261202125026">
+<link rel="stylesheet" href="assets/deck.css?v=20261202130312">
 <link rel="icon" href="assets/75lab-lime.png">
 <script>
 // o GitHub Pages guarda o HTML por 10 min: se já existe versão nova, recarrega com ela
@@ -71,7 +71,11 @@ fetch('versao.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').t
 
 <!-- ===================================================== 01 capa -->
 <section id="capa" class="tela s-capa ativa" data-tema="escuro" data-titulo="Capa" data-cap="">
-  <figure class="foto-capa sangra" aria-hidden="true"><img src="assets/img/ngv-stand.jpg" alt=""><figcaption>Estande NGV · anteprojeto 3D (render)</figcaption></figure>
+  <div class="stand-capa anima dir d2">
+    <figure class="grande amplia" data-amplia="assets/img/ngv-frente.jpg" data-legenda="Estande NGV · vista frontal (render oficial)" data-cursor="Ampliar"><img src="assets/img/ngv-frente.jpg" alt="Estande NGV, vista frontal"><figcaption>Estande NGV · projeto oficial (render 3D)</figcaption></figure>
+    <figure class="amplia" data-amplia="assets/img/ngv-esq.jpg" data-legenda="Estande NGV · diagonal esquerda (render oficial)" data-cursor="Ampliar"><img src="assets/img/ngv-esq.jpg" alt="Estande NGV, diagonal esquerda"></figure>
+    <figure class="amplia" data-amplia="assets/img/ngv-dir.jpg" data-legenda="Estande NGV · diagonal direita (render oficial)" data-cursor="Ampliar"><img src="assets/img/ngv-dir.jpg" alt="Estande NGV, diagonal direita"></figure>
+  </div>
   <span class="eyebrow anima">Homologação de fornecedor · <b>Conexão Farma 2027</b></span>
   <h1 class="anima d1">Tudo o que<br>a NGV pediu,<br><span class="t-lime">num lugar só.</span></h1>
   <p class="lead anima d2">Documentação cadastral, fiscal, técnica e comercial da 75 LAB para o estande de 40 m² da NGV na Conexão Farma 2027, de 16 a 18 de março, no Expo Center Norte.</p>
@@ -226,9 +230,13 @@ fetch('versao.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').t
 
 <!-- ===================================================== 10 escopo -->
 <section id="escopo" class="tela s-esc" data-tema="claro2" data-titulo="Escopo do estande" data-cap="(06) Proposta e pagamento">
-  <span class="eyebrow anima"><b>(06)</b> Escopo do estande · anteprojeto NGV V4</span>
+  <span class="eyebrow anima"><b>(06)</b> Escopo do estande · projeto oficial NGV</span>
   <h2 class="anima d1">8 × 5 m, <span class="onda t-teal">40 m² prontos para abrir.</span></h2>
-  <figure class="render anima esq d2 amplia" data-amplia="assets/img/ngv-stand.jpg" data-legenda="Estande NGV · anteprojeto 3D (render)" data-cursor="Ampliar"><img src="assets/img/ngv-stand.jpg" alt="Render do estande NGV"><figcaption>Anteprojeto 3D (render)</figcaption></figure>
+  <div class="vistas anima esq d2">
+    <figure class="amplia" data-amplia="assets/img/ngv-dir.jpg" data-legenda="Estande NGV · diagonal direita (render oficial)" data-cursor="Ampliar"><img src="assets/img/ngv-dir.jpg" alt="Estande NGV, diagonal direita, com balcão, bancada e roleta"><figcaption>Projeto oficial NGV · render 3D</figcaption></figure>
+    <figure class="amplia" data-amplia="assets/img/ngv-detalhe.jpg" data-legenda="Estande NGV · copa, expositores Brazmix e painel de LED (render oficial)" data-cursor="Ampliar"><img src="assets/img/ngv-detalhe.jpg" alt="Estande NGV, detalhe dos expositores e do painel de LED"></figure>
+    <figure class="amplia" data-amplia="assets/img/ngv-esq.jpg" data-legenda="Estande NGV · diagonal esquerda (render oficial)" data-cursor="Ampliar"><img src="assets/img/ngv-esq.jpg" alt="Estande NGV, diagonal esquerda"></figure>
+  </div>
   <dl class="itens-esc anima d3">
     <div><dt>Piso</dt><dd>Elevado 10 cm, carpete azul</dd></div>
     <div><dt>Estrutura</dt><dd>Sarrafo maciço, compensado 6 mm, bagun preto e laranja</dd></div>
@@ -356,6 +364,6 @@ fetch('versao.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').t
 <div id="cursor"></div><div id="anel"><span id="anelTxt"></span></div>
 <div id="gire"><img src="assets/75lab-lime.png" alt="75 LAB"><div class="tel"></div><h3>Gire o celular</h3><p>A apresentação foi desenhada na horizontal. Deitado, o celular mostra a tela inteira.</p><button class="botao mini" id="verAssim">Ver assim mesmo</button><a class="botao mini" href="NGV-homologacao-75LAB.pdf" download="NGV-homologacao-75LAB.pdf">Baixar PDF</a></div>
 
-<script src="assets/deck.js?v=20261202125026"></script>
+<script src="assets/deck.js?v=20261202130312"></script>
 </body>
 </html>
