@@ -42,7 +42,7 @@ def botao(m):
         return (f'<a class="botao baixa" href="docs/{nome}" download="{nome}" data-doc="{DOCS[nome][0]}" data-cursor="Baixar">'
                 '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 20h16"/></svg>Baixar PDF</a>')
     print('  sem arquivo:', nome)
-    return '<span class="anexo-off">PDF em anexo</span>'
+    return '<span class="anexo-off">Em emissão</span>'
 
 
 def anexos():
