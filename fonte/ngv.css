@@ -116,13 +116,10 @@
 /* ---------- 08 referências ---------- */
 .s-ref .tres{position:absolute;left:72px;right:72px;top:262px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .s-ref article{background:#fff;border:2px solid var(--linha-c);display:flex;flex-direction:column}
-.s-ref article img{width:100%;height:190px;object-fit:cover;display:block;border-bottom:2px solid var(--ink)}
+.s-ref article img{width:100%;height:300px;object-fit:cover;display:block;border-bottom:2px solid var(--ink)}
 .s-ref article .eyebrow{color:var(--teal);margin:18px 22px 0}
 .s-ref article>b{font-family:var(--titulo);font-weight:900;font-size:40px;text-transform:uppercase;line-height:1;margin:6px 22px 10px}
 .s-ref article p{font-size:16px;line-height:1.45;margin:0 22px 18px;min-height:46px}
-.s-ref .contato{margin:auto 22px 22px;border:2px dashed var(--linha-c);padding:12px 14px;display:grid;gap:4px}
-.s-ref .contato span{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
-.s-ref .contato i{font-style:normal;font-size:15px;opacity:.55}
 
 /* ---------- 09 cronograma (gantt) ---------- */
 .s-cro .gantt{position:absolute;left:72px;right:72px;top:244px}
